@@ -6,8 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9221EDDC2EDE447200B0C961 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 9221EDDB2EDE447200B0C961 /* .gitignore */; };
+		9221EDE12EDE49C100B0C961 /* GooglePlaces in Frameworks */ = {isa = PBXBuildFile; productRef = 9221EDE02EDE49C100B0C961 /* GooglePlaces */; };
+		9221EDE32EDE49C100B0C961 /* GooglePlacesSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9221EDE22EDE49C100B0C961 /* GooglePlacesSwift */; };
+		9221EDF12EDE572A00B0C961 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 9221EDF02EDE572A00B0C961 /* FirebaseAuth */; };
+		9221EDF32EDE572A00B0C961 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 9221EDF22EDE572A00B0C961 /* FirebaseFirestore */; };
+		9221EDF52EDE572A00B0C961 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 9221EDF42EDE572A00B0C961 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9221EDCD2EDE43DE00B0C961 /* Hackathon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hackathon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9221EDDB2EDE447200B0C961 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +33,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9221EDE12EDE49C100B0C961 /* GooglePlaces in Frameworks */,
+				9221EDF32EDE572A00B0C961 /* FirebaseFirestore in Frameworks */,
+				9221EDF12EDE572A00B0C961 /* FirebaseAuth in Frameworks */,
+				9221EDF52EDE572A00B0C961 /* FirebaseStorage in Frameworks */,
+				9221EDE32EDE49C100B0C961 /* GooglePlacesSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +47,7 @@
 		9221EDC42EDE43DE00B0C961 = {
 			isa = PBXGroup;
 			children = (
+				9221EDDB2EDE447200B0C961 /* .gitignore */,
 				9221EDCF2EDE43DE00B0C961 /* Hackathon */,
 				9221EDCE2EDE43DE00B0C961 /* Products */,
 			);
@@ -65,6 +81,11 @@
 			);
 			name = Hackathon;
 			packageProductDependencies = (
+				9221EDE02EDE49C100B0C961 /* GooglePlaces */,
+				9221EDE22EDE49C100B0C961 /* GooglePlacesSwift */,
+				9221EDF02EDE572A00B0C961 /* FirebaseAuth */,
+				9221EDF22EDE572A00B0C961 /* FirebaseFirestore */,
+				9221EDF42EDE572A00B0C961 /* FirebaseStorage */,
 			);
 			productName = Hackathon;
 			productReference = 9221EDCD2EDE43DE00B0C961 /* Hackathon.app */;
@@ -94,6 +115,10 @@
 			);
 			mainGroup = 9221EDC42EDE43DE00B0C961;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9221EDDF2EDE49C100B0C961 /* XCRemoteSwiftPackageReference "ios-places-sdk" */,
+				9221EDEF2EDE572A00B0C961 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9221EDCE2EDE43DE00B0C961 /* Products */;
 			projectDirPath = "";
@@ -109,6 +134,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9221EDDC2EDE447200B0C961 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -332,6 +358,53 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9221EDDF2EDE49C100B0C961 /* XCRemoteSwiftPackageReference "ios-places-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-places-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.6.0;
+			};
+		};
+		9221EDEF2EDE572A00B0C961 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9221EDE02EDE49C100B0C961 /* GooglePlaces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9221EDDF2EDE49C100B0C961 /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlaces;
+		};
+		9221EDE22EDE49C100B0C961 /* GooglePlacesSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9221EDDF2EDE49C100B0C961 /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlacesSwift;
+		};
+		9221EDF02EDE572A00B0C961 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9221EDEF2EDE572A00B0C961 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		9221EDF22EDE572A00B0C961 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9221EDEF2EDE572A00B0C961 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		9221EDF42EDE572A00B0C961 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9221EDEF2EDE572A00B0C961 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9221EDC52EDE43DE00B0C961 /* Project object */;
 }
